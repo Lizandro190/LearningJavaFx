@@ -48,7 +48,7 @@ Ademas la clase *Application* es muy importante porque debe ser extendida por ot
 
 JavaFX espera que nuestra clase implemente ciertos métodos para iniciar la aplicación.
 
-Uno de ellos es: 
+Uno de ellos es:
 
 ```java
 @Override
@@ -146,3 +146,23 @@ La explicacion de cada una de ella es:
 Es decir, le estamos diciendo a JavaFX qué contenido debe mostrar.
 
 Los dos metodos restantes son para colocar un nombre a la aplicacion y el ultimo es para mostrar el Stage principal, es decir que se muestre en pantalla.
+
+=== Practica
+
+1. Se realizo un programa que muestra un boton centrado en la pantalla y cuando el usuario da click sobre el este aumenta su valor en 1.
+
+Se adjunta el trabajo dentro de un archivo zip nombrado InterfazSumadorClicks en el que se encuentra el codigo en java de la aplicacion.
+
+*Evidencia de la practica*
+
+#figure(
+  align(center)[
+    #image("imagenes/evidencia_uno.png", width: 25%)
+  ],
+)
+
+#figure(
+  align(center)[
+    #image("imagenes/evidencia_dos.png", width: 25%)
+  ],
+)
